@@ -1,0 +1,164 @@
+% resume.tex
+%
+% (c) 2002 Matthew Boedicker <mboedick@mboedick.org> (original author) http://mboedick.org
+% (c) 2003-2007 David J. Grant <davidgrant-at-gmail.com> http://www.davidgrant.ca
+%
+% This work is licensed under the Creative Commons Attribution-ShareAlike 3.0 Unported License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/3.0/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA.
+
+\documentclass[hidelinks,letterpaper,10pt]{article}
+
+%-----------------------------------------------------------
+%Margin setup
+
+\setlength{\voffset}{0.1in}
+\setlength{\paperwidth}{8.5in}
+\setlength{\paperheight}{11in}
+\setlength{\headheight}{0in}
+\setlength{\headsep}{0in}
+\setlength{\textheight}{11in}
+\setlength{\textheight}{9.5in}
+\setlength{\topskip}{0in}
+\setlength{\topmargin}{-0.5in}
+\setlength{\textwidth}{7.25in}
+\setlength{\oddsidemargin}{-0.5in}
+\setlength{\evensidemargin}{-0.2in}
+%-----------------------------------------------------------
+\usepackage{shading}
+%\textheight=9.0in
+\pagestyle{empty}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\usepackage{CJKutf8}
+
+\usepackage{hyperref}
+\usepackage{tabularx}
+\usepackage{textcomp}
+
+\hypersetup{
+    colorlinks=false,
+    linkcolor=blue,
+}
+
+%-----------------------------------------------------------
+%Custom commands
+\newcommand{\resitem}[1]{\item #1 \vspace{-2pt}}
+\newcommand{\resheading}[1]{{\large \parashade[.9]{sharpcorners}{\textbf{#1 \vphantom{p\^{E}}}}}
+\vspace{-18pt}\noindent\makebox[\linewidth]{\rule{\textwidth}{1pt}}
+}
+\newcommand{\ressubheading}[4]{
+\begin{tabular*}{6.5in}{l@{\extracolsep{\fill}}r}
+        \textbf{#1} & #2
+\end{tabular*}
+\begin{tabular*}{6.5in}{l@{\extracolsep{\fill}}r}
+        \textit{#3} & \textit{#4}
+\end{tabular*}\vspace{-6pt}
+}
+%-----------------------------------------------------------
+
+
+\begin{document}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}X
+                               >{\raggedleft\arraybackslash}l@{}}
+  \textbf{\Large Michael Graczyk} & \href{https://mgraczyk.com}{mgraczyk.com}\\
+  ML/AI researcher and engineer. & michael@mgraczyk.com\\
+  13+ yrs shipping fast multimodal AI to $>$1 B users, raised \$5 M for two startups.
+        & \href{https://github.com/mgraczyk}{github.com/mgraczyk}
+\end{tabularx}
+\\
+
+\vspace{0.1in}
+
+\resheading{Work}
+\begin{itemize}
+\item
+  \ressubheading{\href{https://www.anthropic.com/}{Anthropic}}{2025 - Present}{MTS}{}
+
+\item
+  \ressubheading{\href{https://quilt.app}{Quilt}}{2023 - 2025}{Cofounder and CTO}{}
+  \begin{itemize}
+    \resitem{Raised \$2.5M, scaled team to 9 people}
+    \resitem{Deployed AI agents to public companies with fine-tuned embeddings and search models}
+  \end{itemize}
+
+\item
+  \ressubheading{\href{https://google.com}{Google Research}}{2021 - 2023}{Staff Engineer}{}
+  \begin{itemize}
+    \resitem{Created $>$1M-image dataset and trained/optimized U-Net for Edge TPU, runs on
+    $>$20M Pixel devices}
+    \resitem{Reduced entire pipeline memory/latency/power $>$10\% to make room for my new models}
+  \end{itemize}
+
+\item
+  \ressubheading{\href{https://instagram.com}{Instagram (now Meta)}}{2019 - 2021}{ML Engineer}{}
+  \begin{itemize}
+    \resitem{Increased camera engagement $>$10\% and stories engagement $>$0.5\% new models and data/value model}
+    \resitem{Tech lead for cross-functional efforts across multiple teams of 12+ people, ML at scale domain expert}
+  \end{itemize}
+
+\item
+  \ressubheading{\href{https://hunches.app}{OpenToken and hunches}}{2017 - 2019}{Cofounder and CTO}{}
+  \begin{itemize}
+    \resitem{Raised \$2.6M, hired 3 engineers, built a crypto crowdfunding platform, moved $>$\$40M}
+    \resitem{Company acquired for \$40M after I left and after a pivot}
+  \end{itemize}
+
+\item
+  \ressubheading{\href{https://comma.ai}{comma.ai}}{2016 - 2017}{VP Engineering}{}
+  \begin{itemize}
+    \resitem{Shipped Level 2 self driving to $>$1000 users with behavioral cloning and computer
+    vision}
+    \resitem{Used LSTMs, custom keras\textrightarrow OpenCL compiler, novel multimodal loss, custom data pipeline}
+  \end{itemize}
+
+\item
+  \ressubheading{Google (audio), Qualcomm (DSP arch), Intel (GPU arch)}{2012 - 2016}{Engineer}{}
+
+\end{itemize}
+
+\resheading{Education}
+\begin{itemize}
+\item
+  \ressubheading{\href{https://drive.google.com/file/d/1ZN1fF-wgu_11hmzJcG2MCSIR51ERt7_F/preview}{Stanford University}}{}{MS Electrical Engineering - Machine Learning and Distributed Systems}{}
+
+\item
+  \ressubheading{\href{https://utdirect.utexas.edu/apps/degree/degrees/nlogon/?s_last_name_read=\&s_last_isn_read=\&s_first_name_read=\&s_first_isn_read=\&s_paging_sw=\&s_first_time_sw=X\&s_start_name=graczyk\%2C+michael}{University of Texas at Austin}}
+    {}{BS Mathematics, BS Electrical Engineering}{}
+
+\end{itemize}
+
+\resheading{Papers}
+\begin{itemize}
+\setlength\itemsep{0em}
+\item
+  \href{https://www.semanticscholar.org/paper/Design-and-Analysis-of-a-Hardware-CNN-Accelerator-Kiningham/fbee8198a25a9594707ccb02f3fdfd80cbac13ba}{Design and Analysis of a Hardware CNN Accelerator (2017)}
+\item
+  \href{https://ieeexplore.ieee.org/abstract/document/7602964}{On pre-filtering strategies for the GCC-PHAT algorithm (2016)}
+\item
+  \href{https://cs229.stanford.edu/proj2015/184_report.pdf}{Automatic Product Categorization for Anonymous Marketplaces (2015)}
+
+\end{itemize}
+
+
+\resheading{Everything Else}
+\begin{description}
+\item[Languages:]
+  \href{https://github.com/search?q=user\%3Amgraczyk+language\%3Apython}{Python},
+  \href{https://github.com/search?q=user\%3Amgraczyk+\%28language\%3AC+OR+language\%3AC\%2B\%2B\%29&type=code}{C/C\texttt{++}},
+  \href{https://github.com/search?q=user\%3Amgraczyk+language\%3Arust}{Rust},
+  \href{https://github.com/search?q=user\%3Amgraczyk+language\%3Ajavascript}{Typescript/Javascript},
+  \href{https://github.com/search?q=user\%3Amgraczyk+language\%3Agolang}{Go},
+  \href{https://github.com/search?q=user\%3Amgraczyk+\%28language\%3Amatlab+OR+language\%3Alua+OR+language\%3Aperl+OR+language\%3Aasm+OR+language\%3Ajava+OR+language\%3Ashell\%29&type=code}{Java,
+    C$^\sharp$, Lua, MATLAB, asm, Perl, Hack}
+    
+
+\item[Technologies:]
+  ML (pytorch, jax, tensorflow, tflite), LLMs, Agents, Edge TPUs, React, GCP and AWS
+
+  \item[Other Roles:] Advisor at hero.app (acquired by People.ai), \
+      \href{https://www.virtualstagingai.app/}{Advisor at Virtual Staging AI (acquired by Zillow)}
+
+\end{description}
+
+\end{document}
